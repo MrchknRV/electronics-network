@@ -1,0 +1,92 @@
+[
+  {
+    "model": "network.networknode",
+    "pk": 1,
+    "fields": {
+      "name": "Химзавод \"Кристалл\"",
+      "email": "crystal@factory.by",
+      "country": "Беларусь",
+      "city": "Гомель",
+      "street": "Промышленная",
+      "house_number": "12",
+      "supplier": null,
+      "debt": "0.00",
+      "created_at": "2026-02-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "network.networknode",
+    "pk": 2,
+    "fields": {
+      "name": "Сеть магазинов \"ТехноМир\"",
+      "email": "technomir@retail.by",
+      "country": "Беларусь",
+      "city": "Минск",
+      "street": "Независимости",
+      "house_number": "45",
+      "supplier": 1,
+      "debt": "12500.75",
+      "created_at": "2026-02-01T11:30:00Z"
+    }
+  },
+  {
+    "model": "network.networknode",
+    "pk": 3,
+    "fields": {
+      "name": "ИП Иванов",
+      "email": "ivanov_ip@gmail.com",
+      "country": "Беларусь",
+      "city": "Гомель",
+      "street": "Советская",
+      "house_number": "8",
+      "supplier": 2,
+      "debt": "3400.00",
+      "created_at": "2026-02-01T14:15:00Z"
+    }
+  },
+  {
+    "model": "network.networknode",
+    "pk": 4,
+    "fields": {
+      "name": "ИП Петров",
+      "email": "petrov_ip@tut.by",
+      "country": "Беларусь",
+      "city": "Бобруйск",
+      "street": "Интернациональная",
+      "house_number": "17А",
+      "supplier": 1,
+      "debt": "0.00",
+      "created_at": "2026-02-02T09:45:00Z"
+    }
+  },
+  {
+    "model": "network.product",
+    "pk": 1,
+    "fields": {
+      "network_node": 2,
+      "name": "Смартфон Galaxy S23",
+      "model": "SM-S911B",
+      "release_date": "2023-02-01"
+    }
+  },
+  {
+    "model": "network.product",
+    "pk": 2,
+    "fields": {
+      "network_node": 2,
+      "name": "Ноутбук ASUS ROG",
+      "model": "G733ZW",
+      "release_date": "2022-01-15"
+    }
+  },
+  {
+    "model": "network.product",
+    "pk": 3,
+    "fields": {
+      "network_node": 3,
+      "name": "Наушники Sony WH-1000XM5",
+      "model": "WH-1000XM5",
+      "release_date": "2022-05-20"
+    }
+  }
+]
