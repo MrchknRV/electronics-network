@@ -84,7 +84,7 @@ class NetworkNodeAdmin(admin.ModelAdmin):
         ),
     )
 
-    @admin.display(description='Уровень')
+    @admin.display(description="Уровень")
     def level_display(self, obj):
         level = obj.get_level()
         styles = {

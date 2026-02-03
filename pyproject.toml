@@ -14,7 +14,10 @@ dependencies = [
     "django-filter (>=25.2,<26.0)",
     "python-dotenv (>=1.2.1,<2.0.0)",
     "redis (>=7.1.0,<8.0.0)",
-    "pillow (>=12.1.0,<13.0.0)"
+    "pillow (>=12.1.0,<13.0.0)",
+    "django-cors-headers (>=4.9.0,<5.0.0)",
+    "drf-yasg (>=1.21.14,<2.0.0)",
+    "djangorestframework-simplejwt (>=5.5.1,<6.0.0)"
 ]
 
 
